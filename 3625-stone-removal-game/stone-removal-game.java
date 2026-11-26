@@ -3,7 +3,7 @@ class Solution {
         //int n = n - 10;
         int c = 10;
 
-        while(true){
+        while(n >= 0){
 
             if (c > n){
                 return c % 2 != 0;
@@ -13,6 +13,6 @@ class Solution {
             c--;
         }
 
-        //return false;
+        return false;
     }
 }
